@@ -2312,11 +2312,8 @@ function Player:openStore(serviceName)
 	local playerId = self:getId()
 	openStore(playerId)
 
-	local serviceType = msg:getByte()
-	print("Service type: ", serviceType)
+	--local serviceType = msg:getByte()
 	local category = GameStore.Categories and GameStore.Categories[1] or nil
-
-	print("Service name: ", serviceName)
 
 	if serviceName and serviceName:lower() == "home" then
 		return sendHomePage(playerId)
